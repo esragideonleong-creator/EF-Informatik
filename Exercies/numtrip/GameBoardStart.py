@@ -5,19 +5,25 @@ board = [
     [2, 8, 1, 4, 1],
     [2, 4, 4, 4, 4]
 ]
+def Brett():
+    for zeile in board:
+        for zelle in zeile:
+            print(' -', end='')
+        print(' ')
+        for zelle in zeile:
+            print(f'|{zelle}', end='')
+        print('|')
 
-for zeile in board:
-    for zelle in zeile:
+    for zelle in board[0]:
         print(' -', end='')
     print(' ')
-    for zelle in zeile:
-        print(f'|{zelle}', end='')
-    print('|')
 
-for zelle in board[0]:
-    print(' -', end='')
-print(' ')
+Brett() 
 
-
-x_coordinate = int(input("Was ist die x-Koordinate der Zelle, die du ändern möchtest? (0-4): "))
+x_coordinate = int(input("Was ist die x-Koordinate der Zelle, die du ändern möchtest? (0-4): "))    
 y_coordinate = int(input("Was ist die y-Koordinate der Zelle, die du ändern möchtest? (0-4): "))
+
+
+board[x_coordinate][y_coordinate] = ' '
+
+Brett()
