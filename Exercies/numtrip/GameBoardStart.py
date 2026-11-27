@@ -19,11 +19,13 @@ def Brett():
     print(' ')
 
 Brett() 
+def eingabe_koordinaten():
+    x_coordinate = int(input("Was ist die x-Koordinate der Zelle, die du ändern möchtest? (1-5): "))    
+    y_coordinate = int(input("Was ist die y-Koordinate der Zelle, die du ändern möchtest? (1-5): "))
+    return x_coordinate - 1, y_coordinate - 1
 
-x_coordinate = int(input("Was ist die x-Koordinate der Zelle, die du ändern möchtest? (0-4): "))    
-y_coordinate = int(input("Was ist die y-Koordinate der Zelle, die du ändern möchtest? (0-4): "))
 
-
-board[x_coordinate][y_coordinate] = ' '
+x_coord, y_coord = eingabe_koordinaten()
+board[x_coord][y_coord] = ' '
 
 Brett()
