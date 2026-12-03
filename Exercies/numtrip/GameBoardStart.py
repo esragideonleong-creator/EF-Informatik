@@ -5,7 +5,7 @@ board = [
     [2, 8, 1, 4, 1],
     [2, 4, 4, 4, 4]
 ]
-def Brett():
+def brett_anzeigen():
     for zeile in board:
         for zelle in zeile:
             print(' -', end='')
@@ -23,7 +23,7 @@ def auswerten():
 
 
 
-def eingabe_koordinaten():
+def koordinaten_eingeben():
     x_coordinate = int(input("Was ist die x-Koordinate der Zelle, die du ändern möchtest? (1-5): "))    
     y_coordinate = int(input("Was ist die y-Koordinate der Zelle, die du ändern möchtest? (1-5): "))
     return x_coordinate - 1, y_coordinate - 1
@@ -31,14 +31,14 @@ def eingabe_koordinaten():
 
 def play():
     while True:
-        Brett()
+        brett_anzeigen()
 
-        x_coord, y_coord = eingabe_koordinaten()
+        x_coord, y_coord = koordinaten_eingeben()
         board[x_coord][y_coord] = ' '
 
         auswerten()
-        
-        Brett()
+
+        brett_anzeigen()
 
 play()
 
