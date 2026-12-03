@@ -18,14 +18,27 @@ def Brett():
         print(' -', end='')
     print(' ')
 
-Brett() 
+def auswerten():
+    pass
+
+
+
 def eingabe_koordinaten():
     x_coordinate = int(input("Was ist die x-Koordinate der Zelle, die du ändern möchtest? (1-5): "))    
     y_coordinate = int(input("Was ist die y-Koordinate der Zelle, die du ändern möchtest? (1-5): "))
     return x_coordinate - 1, y_coordinate - 1
 
 
-x_coord, y_coord = eingabe_koordinaten()
-board[x_coord][y_coord] = ' '
+def play():
+    while True:
+        Brett()
 
-Brett()
+        x_coord, y_coord = eingabe_koordinaten()
+        board[x_coord][y_coord] = ' '
+
+        auswerten()
+        
+        Brett()
+
+play()
+
